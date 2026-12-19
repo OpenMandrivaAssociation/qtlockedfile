@@ -7,7 +7,7 @@
 Summary:	QFile extension with advisory locking functions
 Name:		qtlockedfile
 Version:	2.4
-Release:	28.%{commitdate}git%{shortcommit0}%{?dist}
+Release:	29.%{commitdate}git%{shortcommit0}%{?dist}
 
 License:	GPLv3 or LGPLv2 with exceptions
 URL:		https://doc.qt.digia.com/solutions/4/qtlockedfile/qtlockedfile.html
